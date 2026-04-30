@@ -10,8 +10,8 @@ CREATE TABLE IF NOT EXISTS llx_immo_syndic (
     tantieme_total integer DEFAULT 1000,
     fk_user_creat integer,
     fk_user_modif integer,
-    tms timestamp DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-    date_creation datetime DEFAULT CURRENT_TIMESTAMP
+    tms timestamp DEFAULT CURRENT_TIMESTAMP,
+    date_creation timestamp DEFAULT CURRENT_TIMESTAMP
 );
 
 -- Lots/appartements de l'immeuble
@@ -26,7 +26,7 @@ CREATE TABLE IF NOT EXISTS llx_immo_syndic_lot (
     surface real,
     fk_user_creat integer,
     fk_user_modif integer,
-    tms timestamp DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    tms timestamp DEFAULT CURRENT_TIMESTAMP
 );
 
 -- Charges de copropriete
@@ -43,8 +43,8 @@ CREATE TABLE IF NOT EXISTS llx_immo_syndic_charge (
     statut smallint DEFAULT 0,
     fk_user_creat integer,
     fk_user_modif integer,
-    tms timestamp DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-    date_creation datetime DEFAULT CURRENT_TIMESTAMP
+    tms timestamp DEFAULT CURRENT_TIMESTAMP,
+    date_creation timestamp DEFAULT CURRENT_TIMESTAMP
 );
 
 -- Paiements charges par lot
@@ -58,5 +58,5 @@ CREATE TABLE IF NOT EXISTS llx_immo_syndic_paiement (
     statut smallint DEFAULT 0, -- 0=impaye, 1=paye
     fk_user_creat integer,
     fk_user_modif integer,
-    tms timestamp DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    tms timestamp DEFAULT CURRENT_TIMESTAMP
 );
